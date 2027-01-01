@@ -38,6 +38,8 @@ be experimental. Its own README says so.
 
 ## Where the stage is shown
 
+- A `stability` badge, the first badge in the README, linking to this
+  page.
 - A notice at the top of the README, linking to this page.
 - The start of the repository description, for example `Alpha: ...`.
 - A repository topic: `experimental`, `alpha`, `beta` or `ga`.
